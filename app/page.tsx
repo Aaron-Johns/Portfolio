@@ -114,6 +114,31 @@ export default function Portfolio() {
 
         <div className="grid gap-6">
           <motion.div variants={FADE_UP_ANIMATION_VARIANTS} className="group relative border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/20 p-6 rounded-2xl hover:bg-zinc-200 dark:bg-zinc-800/40 transition-colors">
+            <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-1 mb-4">
+              <div>
+                <h3 className="text-xl font-medium text-zinc-900 dark:text-zinc-100">Automation Intern</h3>
+                <p className="text-emerald-600 dark:text-emerald-400 font-medium">Ajio · Reliance Retail</p>
+              </div>
+              <span className="text-sm text-zinc-600 dark:text-zinc-400">Sep – Dec 2026</span>
+            </div>
+            <ul className="space-y-3 text-zinc-600 dark:text-zinc-400 text-sm">
+              {[
+                { name: 'AJIO Feed Verify', detail: 'Vision-model (Gemma) banner QA that checks brands, offer and audience against the landing page. About 9x faster per banner after tuning; approved and handed over to the validation team.' },
+                { name: 'Offline Banner Validator', detail: 'Fully local pipeline using OCR, logo matching and face-attribute models (RapidOCR, OpenCV, ONNX). About 13x faster, trading off some accuracy; written-brand detection improved from 36 to 70 of 86 banners.' },
+                { name: 'Planning Tool', detail: 'Call-out and link correction across 95,051 bookings with an 83.6% pass rate with no issues; the link predictor matched 86% of booked links exactly.' },
+                { name: 'Content Tool', detail: 'Playwright automation for alt-text entry into shared workbooks; 326 of 326 cells correct on a test copy.' },
+              ].map((item) => (
+                <li key={item.name} className="flex items-start gap-2">
+                  <ChevronRight className="w-4 h-4 text-emerald-600 dark:text-emerald-500 shrink-0 mt-0.5" />
+                  <div>
+                    <strong className="text-zinc-700 dark:text-zinc-300">{item.name}:</strong> {item.detail}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </motion.div>
+
+          <motion.div variants={FADE_UP_ANIMATION_VARIANTS} className="group relative border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/20 p-6 rounded-2xl hover:bg-zinc-200 dark:bg-zinc-800/40 transition-colors">
             <div className="flex justify-between items-start mb-4">
               <div>
                 <h3 className="text-xl font-medium text-zinc-900 dark:text-zinc-100">Founder</h3>
@@ -285,7 +310,7 @@ export default function Portfolio() {
               <TerminalSquare className="w-4 h-4 text-zinc-600 dark:text-zinc-400" /> Software & Data
             </h3>
             <div className="flex flex-wrap gap-2">
-              {['Python', 'OpenCV', 'PyTorch', 'Pandas', 'NumPy', 'SQL', 'R', 'GAMA Platform', 'Matplotlib', 'Git', 'Jupyter'].map((skill) => (
+              {['Python', 'OpenCV', 'PyTorch', 'Pandas', 'NumPy', 'SQL', 'R', 'GAMA Platform', 'Matplotlib', 'Playwright', 'ONNX', 'Git', 'Jupyter'].map((skill) => (
                 <span key={skill} className="px-3 py-1.5 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-lg text-sm text-zinc-700 dark:text-zinc-300 hover:border-zinc-400 dark:border-zinc-600 transition-colors">
                   {skill}
                 </span>
