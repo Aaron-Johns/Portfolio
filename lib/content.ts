@@ -186,6 +186,7 @@ export const FLIGHT_LOG: LogEntry[] = [
 
 export const SPECS: { label: string; value: string }[] = [
   { label: 'Software & data', value: 'Python · PyTorch · OpenCV · ONNX · Pandas · NumPy · SQL · R · Playwright · GAMA · Matplotlib · Git · Jupyter' },
+  { label: 'AI tools', value: 'Claude Code · Jev (TypeSafe AI) · Gemma' },
   { label: 'Flight hardware', value: 'Pixhawk · NVIDIA Jetson Orin Nano · Raspberry Pi 4 · ESP32 · Arduino UNO · GNSS modules · Siyi A8 Mini · Skydroid T12 · LoRa HAT · UART / I2C / SPI' },
   { label: 'Education', value: "B.Tech, Artificial Intelligence & Data Science, 2022–2026 · St. Joseph's College of Engineering and Technology, Palai · CGPA 7.71" },
   { label: 'Coursework', value: 'Machine Learning · Big Data Analytics · Robotics · Algorithm Analysis · Statistical Modelling' },
