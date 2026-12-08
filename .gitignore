@@ -8,3 +8,10 @@ coverage/
 
 # Local agent instructions
 CLAUDE.md
+
+# Playwright MCP screenshots/logs
+.playwright-mcp/
+*.tsbuildinfo
+
+# Private certificate originals (reviewed before anything goes to public/)
+certs/

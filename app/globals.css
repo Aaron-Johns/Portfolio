@@ -2,6 +2,48 @@
 
 @custom-variant dark (&:is(.dark, .dark *));
 
+/* Palette: paper, ink, hairline rules and ONE signal colour. Change --signal to re-theme. */
+:root {
+  --paper: #f4f3ef;
+  --ink: #141414;
+  --muted: #6b6a66;
+  --rule: #d6d4cd;
+  --panel: #ecebe6;
+  --signal: #6d3fe0;
+}
+
+.dark {
+  --paper: #0e0e0f;
+  --ink: #ececea;
+  --muted: #8a8a86;
+  --rule: #2a2a2b;
+  --panel: #151516;
+  --signal: #a78bfa;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-panel: var(--panel);
+  --color-signal: var(--signal);
+  --font-sans: var(--font-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-condensed: var(--font-plex-condensed), var(--font-plex-sans), ui-sans-serif, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 @media print {
   html, body, .dark {
     background-color: white !important;
@@ -23,7 +65,7 @@
     color: #4b5563 !important; /* Tailwind gray-600 */
   }
   
-  .text-emerald-400, .text-emerald-500, .bg-emerald-500, .bg-emerald-400 {
+  .text-signal, .text-muted {
     color: #111827 !important; 
     border-color: #9ca3af !important; 
   }
